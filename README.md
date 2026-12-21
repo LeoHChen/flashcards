@@ -47,3 +47,7 @@ This starts the API on `http://localhost:4000` and the Vite dev server on `http:
 Every feature is planned in a GitHub issue before implementation. Releases get a git tag plus a GitHub Release.
 
 See [issue #1](https://github.com/LeoHChen/flashcards/issues/1) for the v1 plan.
+
+## Software license
+
+The original software is available under [MITNC-1.0](LICENSE), which excludes Anthropic and the other parties defined in Section 2. Study materials, user content and other non-code content are excluded.
